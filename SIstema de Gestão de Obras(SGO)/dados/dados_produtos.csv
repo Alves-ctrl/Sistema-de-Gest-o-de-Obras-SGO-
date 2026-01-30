@@ -1,0 +1,135 @@
+codigo,nome,familia
+1,Cimento,Infra+Supra
+2,Arame,Infra+Supra
+3,Areia,Infra+Supra
+4,Cal,Infra+Supra
+5,Cascalho,Infra+Supra
+6,Coluna,Infra+Supra
+7,Disco Diamantado/Madeira,Infra+Supra
+8,Disco Inox,Infra+Supra
+9,Parafusos,Infra+Supra
+10,Pregos,Infra+Supra
+11,Rebite,Infra+Supra
+12,Tabua 10,Infra+Supra
+13,Tabua 15,Infra+Supra
+14,Tabua 20,Infra+Supra
+15,Tabua 30,Infra+Supra
+17,Tijolos,Infra+Supra
+18,Trelica,Infra+Supra
+19,Vergalhão 1/2,Infra+Supra
+20,Vergalhão 1/4,Infra+Supra
+21,Vergalhão 3/16,Infra+Supra
+22,Vergalhão 3/8,Infra+Supra
+23,Vergalhão 4.20,Infra+Supra
+24,Vergalhão 5/16,Infra+Supra
+25,Malha Pop,Infra+Supra
+26,Placa Isopor,Infra+Supra
+27,Plastificante,Infra+Supra
+28,Madeira,Telhado
+29,Telhas,Telhado
+30,Pingadeira/Rufos/Calhas,Telhado
+31,PU,Telhado
+32,Pregos/Parafusos,Telhado
+33,Sika Top,Impermeabilização
+34,Sika 1 18L,Impermeabilização
+35,Neutrol 18L,Impermeabilização
+36,Suporte p/ Caixa d'agua,Hidraulica
+37,Tampo p/ suporte caixa d'agua,Hidraulica
+38,Tubo Sold,Hidraulica
+39,Conexão Sold,Hidraulica
+40,Tubo Esg,Hidraulica
+41,Conexão Esg,Hidraulica
+42,Conexão Azul ,Hidraulica
+43,Tubo Agua Quente,Hidraulica
+44,Conexão Agua Quente,Hidraulica
+45,Caixa d'agua 1000L,Hidraulica
+46,Cola,Hidraulica
+47,Registro,Hidraulica
+48,Caixa Esgoto,Hidraulica
+49,Fita Veda Rosca,Hidraulica
+50,Plug Rosca,Hidraulica
+51,Cabo Flex,Elétrica
+52,Disjuntores,Elétrica
+53,Tomadas,Elétrica
+54,Iluminação,Elétrica
+55,Fita Isolante,Elétrica
+56,Caixa Disjuntores,Elétrica
+57,Padrão,Elétrica
+58,Conduites,Elétrica
+59,Caixa de Luz,Elétrica
+60,Portal,Portas+Vidros
+61,Fechaduras,Portas+Vidros
+62,Fechadura Interna,Portas+Vidros
+63,Dobradiça,Portas+Vidros
+64,Numero,Outros
+65,Piso Suite,Piso
+66,Piso Social,Piso
+67,Piso Chão,Piso
+68,Piso Area Externa,Piso
+69,Rejunte,Piso
+70,Argamassa,Piso
+71,Espaçador,Piso
+72,Cunha p/ junta niveladora,Piso
+73,Piso Laminado,Piso
+74,Rodapé,Piso
+75,Manta p/ Piso Laminado,Piso
+76,Pedra Ferro,Piso
+77,Lavatorios,Marmoraria
+78,Pia Cozinha,Marmoraria
+79,Torneiras/Sifão,Hidraulica
+80,Peitoril/Soleiras,Marmoraria
+81,Material(Vidro),Portas+Vidros
+82,Guarda-Corpo(Vidro),Portas+Vidros
+83,Fixo do Muro,Portas+Vidros
+84,Portão,Portas+Vidros
+85,Tinta Emborrachada Branca,Pintura
+86,Tinta Emborrachada Cinza,Pintura
+87,Tinta Piso,Pintura
+88,Tinta Teto,Pintura
+89,Tinta Parede,Pintura
+90,Tinta Muro,Pintura
+91,Textura,Pintura
+92,Esmale p/ portão,Pintura
+93,Osmocolor,Pintura
+94,Massa Corrida,Pintura
+95,Selador,Pintura
+96,Tinta Direto no Gesso,Pintura
+97,Lixas/Rolos/Trinchas,Pintura
+98,Fita Crepe,Pintura
+99,Pá/Enxada/Linha,Ferramentas
+100,Adaptador Soquete,Ferramentas
+101,Carrinho de Mão,Ferramentas
+102,Chave Virar Ferro,Ferramentas
+103,Serrinha,Ferramentas
+104,Broxas,Impermeabilização
+105,Peneira,Ferramentas
+106,Brocas,Ferramentas
+107,Talhadeira,Ferramentas
+108,Lixa,Ferramentas
+109,Tesoura,Ferramentas
+110,Trena,Ferramentas
+111,Mascaras,Outros
+112,Lona,Outros
+113,Pneu/Camara de ar,Outros
+114,Linha Pedreiro,Outros
+115,Magueira/Acessorios,Outros
+116,Martelo/Marreta,Ferramentas
+117,Luva,Outros
+118,Tinta Spray,Outros
+119,Bloco Espuma,Outros
+120,Ponteiro,Ferramentas
+121,Mangueira de Nivel,Outros
+122,Rebaixamentos,Gesso
+123,Reboco Paredes,Gesso
+124,Flange/Boia,Hidraulica
+125,Conexão Roscavel,Hidraulica
+126,Pedreiro,Mão de Obra
+127,Ajudante,Mão de Obra
+128,Eletricista,Mão de Obra
+129,Gesseiro,Mão de Obra
+130,Pintor,Mão de Obra
+131,Portas,Mão de Obra
+132,Betoneira,Locação
+133,Compactador,Locação
+134,Martelete,Locação
+135,Conteiner,Locação
